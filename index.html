@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Laptop World - Premium Laptop Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">LaptopWorld</div>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <h1>Your Next Laptop Awaits</h1>
+    <p>Explore the best laptops for gaming, productivity, and creativity</p>
+    <a href="#products" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Filters (Static UI) -->
+  <section class="filters">
+    <h2>Filter Laptops</h2>
+    <div class="filter-options">
+      <select>
+        <option>All Brands</option>
+        <option>HP</option>
+        <option>Dell</option>
+        <option>Lenovo</option>
+        <option>Apple</option>
+      </select>
+      <select>
+        <option>Price Range</option>
+        <option>Under $800</option>
+        <option>$800 - $1200</option>
+        <option>Above $1200</option>
+      </select>
+      <select>
+        <option>Processor</option>
+        <option>i5</option>
+        <option>i7</option>
+        <option>Ryzen 5</option>
+        <option>Ryzen 7</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- Product Section -->
+  <section class="products" id="products">
+    <h2>Our Bestsellers</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="laptop 1.jpeg" alt="Laptop 1">
+        <h3>Gaming Beast X1</h3>
+        <p>Intel i7, RTX 3060, 16GB RAM</p>
+        <span>$1,299</span>
+        <button onclick="addToCart('Gaming Beast X1')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="laptop 2.jpg" alt="Laptop 2">
+        <h3>WorkPro Z5</h3>
+        <p>Intel i5, 512GB SSD, 8GB RAM</p>
+        <span>$849</span>
+        <button onclick="addToCart('WorkPro Z5')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="laptop 3.jpg" alt="Laptop 3">
+        <h3>UltraBook Air</h3>
+        <p>Ryzen 5, 1TB SSD, 16GB RAM</p>
+        <span>$999</span>
+        <button onclick="addToCart('UltraBook Air')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="laptop 4.jpeg" alt="Laptop 4">
+        <h3>MacBook Pro M2</h3>
+        <p>Apple M2, 512GB SSD, 8GB RAM</p>
+        <span>$1,499</span>
+        <button onclick="addToCart('MacBook Pro M2')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <img src="user 1.jpg" alt="User 1">
+        <p>"Amazing performance and battery life. Highly recommend LaptopWorld!"</p>
+        <h4>- Sarah Khan</h4>
+      </div>
+      <div class="testimonial">
+        <img src="user 2.png" alt="User 2">
+        <p>"Quick delivery and great support team. My gaming rig is perfect!"</p>
+        <h4>- John Doe</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <h3>Contact Us</h3>
+    <p>Email: support@laptopworld.com</p>
+    <p>Phone: +1 800 123 4567</p>
+    <p>&copy; 2025 LaptopWorld. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
